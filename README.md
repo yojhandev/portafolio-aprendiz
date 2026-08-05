@@ -1,4 +1,4 @@
-\## PRESENTACION
+## PRESENTACION
 
 
 
@@ -8,7 +8,7 @@ Hola soy Yojhan Felipe Forero Triviño, aprendiz de Análisis y Desarrollo de So
 
 
 
-\## OBJETIVOS
+## OBJETIVOS
 
 
 
@@ -23,7 +23,7 @@ Hola soy Yojhan Felipe Forero Triviño, aprendiz de Análisis y Desarrollo de So
 
 
 
-\## TECNOLOGIAS
+## TECNOLOGIAS
 
 
 
@@ -44,7 +44,7 @@ Hola soy Yojhan Felipe Forero Triviño, aprendiz de Análisis y Desarrollo de So
 
 
 
-\## EVIDENCIAS
+## EVIDENCIAS
 
 
 
@@ -56,7 +56,7 @@ La evidencia del curso se encuentra en la carpeta evidencias
 
 
 
-\## AUTOR
+## AUTOR
 
 
 
